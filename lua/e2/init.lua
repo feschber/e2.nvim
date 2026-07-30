@@ -4,7 +4,7 @@ local function setup()
   configs.e2 = {
     install_info = {
       url = 'https://github.com/feschber/tree-sitter-e2.git',
-      files = { 'src/parser.c' }, -- note that some parsers also require src/scanner.c or src/scanner.cc
+      files = { 'src/parser.c' },
       branch = 'master',
     },
   }
